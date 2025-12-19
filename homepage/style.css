@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: aquamarine;
+}
+.welcome {
+    background-image: url(/scrima-course/homepage/images/Chennai_Central_D.jpg);
+    background-size: 100% 100%;
+    background-position: center top;
+    background-repeat: no-repeat;
+    height: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: black;
+    text-shadow: 0 0 10px white;
+    
+}
+
+.section-wrapper {
+    display: flex;
+    justify-content: space-around;
+    background-color: aquamarine;
+
+}
+
+.sections {
+    width: 250px;
+    text-align: center;
+    
+}
+.sections img{
+    object-fit: cover;
+    border-radius: 100%;
+    width: 150px;
+    margin: 0 0 10px 0;
+}
+.sections h4 {
+    margin: 0 0 10px 0;
+}
+
+#section-h1 {
+    text-align: center;
+    margin: 10px 0 10px 0;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-around;
+    width: 400px;
+    text-align: center;
+    color: #2b2839;
+    background: #ddebf8;
+    border-bottom: 8px solid #d8cefe;
+}

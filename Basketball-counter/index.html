@@ -1,0 +1,48 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Basketball Counter</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="scoreboard">
+        <section class="side">
+            <h1 class="title">HOME</h1>
+
+            <div class="display">
+                <span class="score" id="home-score">0</span>
+            </div>
+
+            <div class="controls">
+                <button onclick="updateHome(1)" class="small">+1</button>
+                <button onclick="updateHome(2)" class="small">+2</button>
+                <button onclick="updateHome(3)" class="small">+3</button>
+            </div>
+
+        </section>
+
+        <section class="side">
+            <h1 class="title">GUEST</h1>
+
+            <div class="display">
+                <span class="score" id="guest-score">0</span>
+            </div>
+
+            <div class="controls">
+                <button onclick="updateGuest(1)" class="small">+1</button>
+                <button onclick="updateGuest(2)" class="small">+2</button>
+                <button onclick="updateGuest(3)" class="small">+3</button>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
